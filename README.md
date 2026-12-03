@@ -20,6 +20,12 @@ I'm the CTO & Cybersecurity Lead at VYR in Singapore. I build custom AI agents f
 
 For teams that release sensitive documents, my PDF checker can find a reviewer's note that survives in an annotation or compressed object. Its sample reports distinguish a match from a file it could only partially inspect. [Inspect the PDF release checker](https://github.com/dextee/pdf-release-preflight)
 
+## Singapore cybersecurity compliance
+
+**Mapping Cyber Trust to ISO 27001.** Cyber Trust (2025) is Singapore's tiered organisational cybersecurity standard (SS 712:2025), covering classical, cloud, OT and AI security, with certification valid three years and audited annually. I extracted its published structure into a public toolkit: 22 preparedness domains, 214 clauses across five tiers, and each clause's official cross-reference to ISO/IEC 27001:2022 (319 mappings), plus a CLI that scores readiness and looks up either direction. [Open the Cyber Trust readiness toolkit](https://github.com/dextee/sg-cyber-trust-readiness)
+
+The toolkit tracks readiness only — certification runs through CSA-appointed bodies, and only organisations in CSA's directory may claim the mark. It exists so an ISO 27001-certified team can see exactly which Cyber Trust clauses they already satisfy, and which gaps an audit would find.
+
 ## More engineering work
 
 - **Choosing a model.** Two routing strategies each scored 20/20 on the same synthetic billing cases in two trials. The second model added about 19 seconds per batch. The records and offline grader are public. [Replay the routing evaluation](https://github.com/dextee/agent-routing-evals/releases/tag/v0.1.1)

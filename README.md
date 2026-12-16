@@ -6,6 +6,12 @@ I'm the CTO & Cybersecurity Lead at VYR in Singapore. I build custom AI agents f
 
 **Cybersecurity assessments.** If you're launching a web application, connecting an agent to business data or deciding which security fixes to prioritise, tell me the system and your deadline. You'll get findings your engineers can trace, remediation priorities and agreed retest criteria. [Discuss a security assessment with me](https://www.linkedin.com/in/dexterng/) · [See a sample finding](https://github.com/dextee/dextee/tree/main/security-review)
 
+## Featured guide: Thai document engineering
+
+[![Thai Document Engineering — the ultimate guide to building and testing documents in Thai](https://raw.githubusercontent.com/dextee/thai-document-engineering/main/assets/banner.svg)](https://github.com/dextee/thai-document-engineering)
+
+Thai vowels are stored before the consonant they follow, tone marks stack above and below the line, and words carry no spaces — so Thai documents fail in ways a non-reader cannot see. This guide covers the Unicode model, fonts and shaping engines, PDF/DOCX/HTML build pipelines, and a runnable pytest suite (24 tests) with CI that proves the output. [Open the guide](https://github.com/dextee/thai-document-engineering) · [Run the examples](https://github.com/dextee/thai-document-engineering/tree/main/examples) · [Read the testing bible](https://github.com/dextee/thai-document-engineering/blob/main/docs/04-testing-thai-documents.md)
+
 ## AI agents in practice
 
 **Live client work.** For food distributor MM Trading, VYR's live workflow takes in purchase orders, validates them and routes them for human approval before preparing a draft in Xero. [VYR's published client work](https://vyrwork.com/) · [Explore the workflow catalog](https://github.com/dextee/vyr-agent-os-workflows/blob/main/docs/workflows/README.md)
